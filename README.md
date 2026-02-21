@@ -1,11 +1,12 @@
-📡 Comparative Performance Analysis of LDPC and Convolutional Codes for Image Transmission over Fading Channel
+Comparative Performance Analysis of LDPC and Convolutional Codes for Image Transmission over Fading Channel
+
 📖 Overview
 
 This project presents a comparative performance analysis of Low-Density Parity-Check (LDPC) codes and Convolutional Codes for reliable image transmission over a simulated fading channel using Python.
 
 Wireless communication channels are affected by multipath fading and additive noise, which degrade transmission quality. To improve reliability, forward error correction (FEC) techniques are used. This project implements an end-to-end digital communication system to evaluate and compare the robustness of LDPC and Convolutional coding schemes under fading conditions.
 
-🎯 Objectives
+^^ Objectives
 
 Implement an image transmission system over a fading channel
 
@@ -17,7 +18,7 @@ Compare performance using BER and PSNR metrics
 
 Analyze reconstructed image quality at different SNR levels
 
-🧠 System Architecture
+^^ System Architecture
 
 The implemented system follows the standard digital communication pipeline:
 Image Input
@@ -38,7 +39,7 @@ Image Reconstruction
    ↓
 Performance Evaluation
 
-📊 Performance Metrics
+^^ Performance Metrics
 
 Bit Error Rate (BER) – Measures transmission reliability
 
@@ -48,7 +49,7 @@ Peak Signal-to-Noise Ratio (PSNR) – Evaluates reconstructed image quality
 
 Visual Comparison – Original vs Received Image
 
-🛠 Technologies Used
+^^ Technologies Used
 
 Python 3.x
 
@@ -62,7 +63,7 @@ Pillow
 
 pyldpc (for LDPC implementation)
 
-📦 Installation
+^^ Installation
 1️⃣ Clone the repository
 git clone https://github.com/your-username/ldpc-vs-convcode-fading-channel.git
 cd ldpc-vs-convcode-fading-channel
@@ -73,7 +74,7 @@ Or use:
 
 pip install -r requirements.txt
 
-▶️ How to Run
+^^ How to Run
 
 Run the main script:
 
@@ -107,7 +108,8 @@ Channel parameters
 ├── results/
 ├── requirements.txt
 └── README.md
-📈 Expected Output
+
+^^ Expected Output
 
 BER vs SNR comparison plots
 
@@ -117,10 +119,10 @@ Reconstructed output images
 
 Performance comparison summary
 
-🔬 Conclusion
+^^ Conclusion
 
 This project demonstrates the comparative robustness of LDPC and Convolutional coding techniques under fading channel conditions. The results highlight trade-offs between error correction capability, decoding complexity, and reconstructed image quality.
 
-👨‍💻 Author
+^^ Author
 
 Devanshi Mohan
